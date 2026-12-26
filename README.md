@@ -1,100 +1,100 @@
 <h1>UFO Preston Dennett</h1>
 <h2>UFO incidences written about by Preston Dennett from 2017 to 2026. UFO info is dated 
 from 1930's worldwide.</h2>
-        <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #336 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-        <h2 class="chapter-title">
-          <a href="https://youtu.be/GBzCWDOhPfE" 
-          title="336. The Aliens Have Landed: Ten Amazing UFO Landing Cases."
-          aria-label="336. The Aliens Have Landed: Ten Amazing UFO Landing Cases"
-          target="_blank" rel="noopener noreferrer">EPISODE #336. THE<br>
-          ALIENS HAVE<br>
-          LANDED:<br>
-          TEN AMAZING<br>
-          UFO LANDING<br>
-          CASES</a></h2>
-        <article>
-          <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-          <h3>August 28, 2026 (1:07:31)</h3>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #336 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 class="chapter-title">
+  <a href="https://youtu.be/GBzCWDOhPfE" 
+  title="336. The Aliens Have Landed: Ten Amazing UFO Landing Cases."
+  aria-label="336. The Aliens Have Landed: Ten Amazing UFO Landing Cases"
+  target="_blank" rel="noopener noreferrer">EPISODE #336. THE<br>
+  ALIENS HAVE<br>
+  LANDED:<br>
+  TEN AMAZING<br>
+  UFO LANDING<br>
+  CASES</a></h2>
+  <article>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <h3>August 28, 2026 (1:07:31)</h3>
 
-          <p class="tallFirstLetter">UFO landings are an important category of close encounters that 
-          deserves more research. Compared to sightings, landings are exceedingly rare. UFO landings 
-          often result in hard physical evidence. This alone makes them worthy of attention. This 
-          video presents ten cases from across the world, each adding another piece of the puzzle 
-          to solving the UFO mystery.</p>
+    <p class="tallFirstLetter">UFO landings are an important category of close encounters that 
+    deserves more research. Compared to sightings, landings are exceedingly rare. UFO landings 
+    often result in hard physical evidence. This alone makes them worthy of attention. This 
+    video presents ten cases from across the world, each adding another piece of the puzzle 
+    to solving the UFO mystery.</p>
 
-          <p><b>UFO LANDING AT EPSOM, AUSTRALIA.</b> On the <b>night of May 24, 1965</b>, three men 
-          at the Epsom Retreat Hotel in Epsom, Australia ran outside to see a strange craft performing 
-          incredible maneuvers at low elevation just a few hundred feet away. At one point, they saw 
-          it seem to land on the ground. After about 40 minutes, the craft departed. Shortly later, the 
-          men found impressive landed traces on the ground.</p>
+    <p><b>UFO LANDING AT EPSOM, AUSTRALIA.</b> On the <b>night of May 24, 1965</b>, three men 
+    at the Epsom Retreat Hotel in Epsom, Australia ran outside to see a strange craft performing 
+    incredible maneuvers at low elevation just a few hundred feet away. At one point, they saw 
+    it seem to land on the ground. After about 40 minutes, the craft departed. Shortly later, the 
+    men found impressive landed traces on the ground.</p>
 
-          <p><b>UFO LANDING IN BRANSON, MISSOURI.</b> On <b>night in May 1967</b>, a lady and a friend 
-          drove on Hwy 76 near Branson, Missouri and came upon a disc-shaped craft sitting on the road. 
-          It blocked the entire left lane and part of the right. As the driver swerved around the craft, 
-          it lit up with light. The passenger in the car broke into tears. This was one of three landing 
-          cases in this area around this time.</p>
+    <p><b>UFO LANDING IN BRANSON, MISSOURI.</b> On <b>night in May 1967</b>, a lady and a friend 
+    drove on Hwy 76 near Branson, Missouri and came upon a disc-shaped craft sitting on the road. 
+    It blocked the entire left lane and part of the right. As the driver swerved around the craft, 
+    it lit up with light. The passenger in the car broke into tears. This was one of three landing 
+    cases in this area around this time.</p>
 
-          <p><b>UFO LANDING IN SOPLEY, ENGLAND.</b> Around <b>midnight on November 6, 1967</b>, Karl 
-          Farlow drove along the A338 road near Sopley, England when a glowing green craft appeared ahead 
-          of him on the road. His truck’s electrical system failed, and a nearby car also stalled. A tube 
-          came out of the craft and began to vacuum items from the roadside. After the craft left, the 
-          govt went to great lengths to cover up the truth.</p>
+    <p><b>UFO LANDING IN SOPLEY, ENGLAND.</b> Around <b>midnight on November 6, 1967</b>, Karl 
+    Farlow drove along the A338 road near Sopley, England when a glowing green craft appeared ahead 
+    of him on the road. His truck’s electrical system failed, and a nearby car also stalled. A tube 
+    came out of the craft and began to vacuum items from the roadside. After the craft left, the 
+    govt went to great lengths to cover up the truth.</p>
 
-          <p><b>UFO LANDING AT ROCK FALLS, ILLINOIS.</b> At <b>2am on June 15, 1968</b>, three women drove 
-          on Hwy 88 east of Rock Falls when a UFO appeared. It quickly moved across the highway in front 
-          of them, coming lower and lower. It was as big as a jet and totally silent. The women stopped 
-          the car as the object landed behind a grove of trees. They fled in fear. The next day, there 
-          were other sightings in the area.</p>
+    <p><b>UFO LANDING AT ROCK FALLS, ILLINOIS.</b> At <b>2am on June 15, 1968</b>, three women drove 
+    on Hwy 88 east of Rock Falls when a UFO appeared. It quickly moved across the highway in front 
+    of them, coming lower and lower. It was as big as a jet and totally silent. The women stopped 
+    the car as the object landed behind a grove of trees. They fled in fear. The next day, there 
+    were other sightings in the area.</p>
 
-          <p><b>UFO LANDING IN VAN HORNE, IOWA.</b> On the <b>night of July 13, 1969</b>, two young ladies 
-          saw a UFO rise from the soybean fields on their farm in Van Horne, Iowa. The craft zoomed away 
-          at high speed. The next morning, a perfect circle of burned vegetation was found where they had 
-          seen the craft. The landing traces attracted nationwide attention and became one of the best-verified 
-          UFO landing trace cases on record.</p>
+    <p><b>UFO LANDING IN VAN HORNE, IOWA.</b> On the <b>night of July 13, 1969</b>, two young ladies 
+    saw a UFO rise from the soybean fields on their farm in Van Horne, Iowa. The craft zoomed away 
+    at high speed. The next morning, a perfect circle of burned vegetation was found where they had 
+    seen the craft. The landing traces attracted nationwide attention and became one of the best-verified 
+    UFO landing trace cases on record.</p>
 
-          <p><b>UFO LANDING IN PALM SPRINGS, CALIFORNIA.</b> One <b>night in December 1972</b>, three young 
-          men were outside their home in Palm Springs, California and used binoculars to observe three strange 
-          craft hovering by the nearby mountains. Two of the craft darted away, but one seemed to come in for 
-          a landing. They called the nearby airport who said they saw them on radar. The next day, they found 
-          a strange circle of burned ground where they had seen the craft land.</p>
+    <p><b>UFO LANDING IN PALM SPRINGS, CALIFORNIA.</b> One <b>night in December 1972</b>, three young 
+    men were outside their home in Palm Springs, California and used binoculars to observe three strange 
+    craft hovering by the nearby mountains. Two of the craft darted away, but one seemed to come in for 
+    a landing. They called the nearby airport who said they saw them on radar. The next day, they found 
+    a strange circle of burned ground where they had seen the craft land.</p>
 
-          <p><b>UFO LANDING IN LAS BARDENAS REALES, SPAIN.</b> On the <b>night of January 2, 1972</b>, there 
-          were multiple reports that a UFO had landed on the Las Bardenas Reales Artillery Range in Spain. At 
-          first the reports were covered up and debunked by the Spanish government. Later investigations showed 
-          that the case was more extensive and that the government considered it one of the best verified cases 
-          in their books.</p>
+    <p><b>UFO LANDING IN LAS BARDENAS REALES, SPAIN.</b> On the <b>night of January 2, 1972</b>, there 
+    were multiple reports that a UFO had landed on the Las Bardenas Reales Artillery Range in Spain. At 
+    first the reports were covered up and debunked by the Spanish government. Later investigations showed 
+    that the case was more extensive and that the government considered it one of the best verified cases 
+    in their books.</p>
 
-          <p><b>UFO LANDING IN SAN MICHELE, ITALY.</b> On the <b>morning of September 2, 1978</b>, Roberto 
-          Pozzi looked out the second-story window of his family’s home in San Michele in Italy and was amazed 
-          to see a strange craft rising from the cornfield. The craft darted away. Rushing to the spot with his 
-          family, they found a strange area of squashed cornstalks. This was one of a series of UFO landings 
-          in the area.</p>
+    <p><b>UFO LANDING IN SAN MICHELE, ITALY.</b> On the <b>morning of September 2, 1978</b>, Roberto 
+    Pozzi looked out the second-story window of his family’s home in San Michele in Italy and was amazed 
+    to see a strange craft rising from the cornfield. The craft darted away. Rushing to the spot with his 
+    family, they found a strange area of squashed cornstalks. This was one of a series of UFO landings 
+    in the area.</p>
 
-          <p><b>UFO LANDING IN SOROCABA, BRAZIL.</b> Around <b>dusk one evening in June 1979</b>, a married 
-		  couple (both professionals) were amazed to see a top-shaped craft with portholes hovering about twenty 
-		  feet away from their home in Sorocaba, Brazil. It was no more than twenty feet elevation and remained 
-		  in full view for almost forty minutes. Finally, it moved off. That year, there was a wave of sightings 
-		  in the area, including one other landing with humanoids.</p>
+    <p><b>UFO LANDING IN SOROCABA, BRAZIL.</b> Around <b>dusk one evening in June 1979</b>, a married 
+    couple (both professionals) were amazed to see a top-shaped craft with portholes hovering about twenty 
+    feet away from their home in Sorocaba, Brazil. It was no more than twenty feet elevation and remained 
+    in full view for almost forty minutes. Finally, it moved off. That year, there was a wave of sightings 
+    in the area, including one other landing with humanoids.</p>
 
-          <p><b>UFO LANDING ON AN ESTONIAN ISLAND.</b> <b>AUGUST 1980.</b> One <b>night in late August 1980</b>, 
-		  an anonymous factory worker was making a routine check of the company grounds and was shocked to see a 
-		  strange cylindrical shaped object sitting on the factory property. The object was swirling with colors. 
-		  A smaller box-like contraption sat next to it on the ground. Suddenly the smaller object emitted an 
-		  orange beam of light which struck the man, knocking him down. The cylinder transformed into a saucer-
-		  shaped craft which promptly disappeared.</p>
+    <p><b>UFO LANDING ON AN ESTONIAN ISLAND.</b> <b>AUGUST 1980.</b> One <b>night in late August 1980</b>, 
+    an anonymous factory worker was making a routine check of the company grounds and was shocked to see a 
+    strange cylindrical shaped object sitting on the factory property. The object was swirling with colors. 
+    A smaller box-like contraption sat next to it on the ground. Suddenly the smaller object emitted an 
+    orange beam of light which struck the man, knocking him down. The cylinder transformed into a saucer-
+    shaped craft which promptly disappeared.</p>
 
-          <p>These ten UFO landing cases represent the tip of the iceberg. While they are rare compared to sightings, 
-		  there are still many thousands of documented cases on record. These kinds of cases are of profound importance 
-		  as they often result in strange landing traces which can provide clues as to the nature of these craft.</p>
-          <p>#uap #ufo</p>
+    <p>These ten UFO landing cases represent the tip of the iceberg. While they are rare compared to sightings, 
+    there are still many thousands of documented cases on record. These kinds of cases are of profound importance 
+    as they often result in strange landing traces which can provide clues as to the nature of these craft.</p>
+    <p>#uap #ufo</p>
 
-          <p><a href="https://prestondennett.weebly.com/" target="blank" rel="noopener noreferrer" 
-          title="Preston Dennett Website">PRESTON DENNETT WEBSITE:</a></p>
+    <p><a href="https://prestondennett.weebly.com/" target="blank" rel="noopener noreferrer" 
+    title="Preston Dennett Website">PRESTON DENNETT WEBSITE:</a></p>
 
-        </article>
-        <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #335 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-        <h2 class="chapter-title">
-          <a href="https://youtu.be/63i4YYMXkPY" 
+  </article>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #335 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <h2 class="chapter-title">
+    <a href="https://youtu.be/63i4YYMXkPY" 
           title="335. Frozen in Fear: Ten Very Scary Encounters with Extraterrestrials."
           aria-label="335. Frozen in Fear: Ten Very Scary Encounters with Extraterrestrials"
           target="_blank" rel="noopener noreferrer">EPISODE #335.<br>
@@ -102,55 +102,55 @@ from 1930's worldwide.</h2>
           TEN VERY SCARY<br>
           ENCOUNTERS<br>
           WITH<br>
-          EXTRATERRESTRIALS</a></h2>
-        <article>
-          <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-          <h3>August 21, 2026 (1:04:25)</h3>
+    EXTRATERRESTRIALS</a></h2>
+  <article>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <h3>August 21, 2026 (1:04:25)</h3>
 
-          <p class="tallFirstLetter">Cases involving face-to-face encounters with humanoids now number 
-          in the tens of thousands, but more accurately probably number in the millions. They are 
-          reported by all kinds of people from all over the world. These cases hold the answers to who 
-          these visitors are, where they come from and why they are here. This makes them crucially 
-          important.  And yet, they are not getting the attention they deserve. Not yet! This video 
-          presents ten revealing cases, each of which adds to our knowledge of the extraterrestrial 
-          presence on our planet.</p>
+    <p class="tallFirstLetter">Cases involving face-to-face encounters with humanoids now number 
+    in the tens of thousands, but more accurately probably number in the millions. They are 
+    reported by all kinds of people from all over the world. These cases hold the answers to who 
+    these visitors are, where they come from and why they are here. This makes them crucially 
+    important.  And yet, they are not getting the attention they deserve. Not yet! This video 
+    presents ten revealing cases, each of which adds to our knowledge of the extraterrestrial 
+    presence on our planet.</p>
 
-          <p><b>SOMETHING WATCHING ME.</b> In <b>1928</b>, a father and his young daughter walked 
-          through the fields of rural Leicester, England. The father was napping when the daughter 
-          saw a strange dark figure standing next to a spherical craft sitting on the ground. She 
-          tried to wake up her father to see, but when he finally woke up, the strange being and its 
-          craft were both gone.</p>
+    <p><b>SOMETHING WATCHING ME.</b> In <b>1928</b>, a father and his young daughter walked 
+    through the fields of rural Leicester, England. The father was napping when the daughter 
+    saw a strange dark figure standing next to a spherical craft sitting on the ground. She 
+    tried to wake up her father to see, but when he finally woke up, the strange being and its 
+    craft were both gone.</p>
 
-          <p><b>FROZEN IN FEAR.</b> Reaching back to the <b>1850s</b>, a farm family in rural Piedmont, 
-          Missouri report having ongoing encounters with gray aliens. In 1930, a 10-year-old girl in the 
-          family was visited by grays while sleeping on the porch. She learned that all members of the 
-          family had seen the grays. They often saw strange orbs too. Even in 2016, encounters continued.</p>
+    <p><b>FROZEN IN FEAR.</b> Reaching back to the <b>1850s</b>, a farm family in rural Piedmont, 
+    Missouri report having ongoing encounters with gray aliens. In 1930, a 10-year-old girl in the 
+    family was visited by grays while sleeping on the porch. She learned that all members of the 
+    family had seen the grays. They often saw strange orbs too. Even in 2016, encounters continued.</p>
 
-          <p><b>BLACK STARING EYES.</b> At <b>8:15 am on January 5, 1966</b>, Violet Bricker drove on Hwy 94 
-          two miles north of La Harpe, Illinois and saw a flash of light in the sky. Very quickly a silvery 
-          craft approached and hovered overhead. She then saw a short man in a white jumpsuit standing on a 
-          platform looking at her with black staring eyes. After a few moments, the craft took off.</p>
+    <p><b>BLACK STARING EYES.</b> At <b>8:15 am on January 5, 1966</b>, Violet Bricker drove on Hwy 94 
+    two miles north of La Harpe, Illinois and saw a flash of light in the sky. Very quickly a silvery 
+    craft approached and hovered overhead. She then saw a short man in a white jumpsuit standing on a 
+    platform looking at her with black staring eyes. After a few moments, the craft took off.</p>
  
-          <p><b>AMONGST THE STARS.</b> One <b>night in November 1969</b>, a man was inside a school near Hume, 
-          Argentina when he heard screaming. Rushing outside, he saw a teacher and several students staring up 
-          at a glowing red, saucer-shaped craft quickly descending. He was amazed to see humanoid figures moving 
-          inside the dome. Shortly later, the craft rose upward and departed.</p>
+    <p><b>AMONGST THE STARS.</b> One <b>night in November 1969</b>, a man was inside a school near Hume, 
+    Argentina when he heard screaming. Rushing outside, he saw a teacher and several students staring up 
+    at a glowing red, saucer-shaped craft quickly descending. He was amazed to see humanoid figures moving 
+    inside the dome. Shortly later, the craft rose upward and departed.</p>
 
-          <p><b>THE ALIENS BY THE ICE-CREAM SHOP.</b> On the <b>night of December 27, 1969</b>, a mother 
-          and daughter sat on a sidewalk in Atlanta, Georgia and saw a disc-shaped craft hover overhead 
-          and release a transparent sphere which dropped down and released three dark humanoids who 
-          performed a strange activity. Soon the figures and the craft mysteriously disappeared.</p>
+    <p><b>THE ALIENS BY THE ICE-CREAM SHOP.</b> On the <b>night of December 27, 1969</b>, a mother 
+    and daughter sat on a sidewalk in Atlanta, Georgia and saw a disc-shaped craft hover overhead 
+    and release a transparent sphere which dropped down and released three dark humanoids who 
+    performed a strange activity. Soon the figures and the craft mysteriously disappeared.</p>
 
-          <p><b>APE-LIKE BEINGS.</b> One <b>day in July 1973</b>, three young brothers saw a disc-shaped 
-          craft above their neighbor’s backyard in Greenville, Mississippi. Two ape-like beings in jumpsuits 
-          emerged and walked around a catwalk encircling the craft. They paid no attention to the boys and 
-          were intent on their craft. Soon the beings re-entered the craft rose, which ascended at high speed.</p>
- 
-          <p><b>I’M NOT CRAZY; THIS HAPPENED TO ME.</b> One <b>night in August 1975</b>, an 8-year-old girl 
-          was at her friend’s home in Highland Park, Michigan. She woke up to visit the bathroom and encountered 
-          a gray ET in the hallway. As she stared in shock, it mimicked her movements. The girl wet herself and 
-          fainted. She woke up back in bed. She wondered if it was a dream until years later when she saw images 
-          of grays and learned that her friend’s brother had also seen gray aliens.</p>
+    <p><b>APE-LIKE BEINGS.</b> One <b>day in July 1973</b>, three young brothers saw a disc-shaped 
+    craft above their neighbor’s backyard in Greenville, Mississippi. Two ape-like beings in jumpsuits 
+    emerged and walked around a catwalk encircling the craft. They paid no attention to the boys and 
+    were intent on their craft. Soon the beings re-entered the craft rose, which ascended at high speed.</p>
+
+    <p><b>I’M NOT CRAZY; THIS HAPPENED TO ME.</b> One <b>night in August 1975</b>, an 8-year-old girl 
+    was at her friend’s home in Highland Park, Michigan. She woke up to visit the bathroom and encountered 
+    a gray ET in the hallway. As she stared in shock, it mimicked her movements. The girl wet herself and 
+    fainted. She woke up back in bed. She wondered if it was a dream until years later when she saw images 
+    of grays and learned that her friend’s brother had also seen gray aliens.</p>
 
           <p><b>THEY LOOKED VERY BEAUTIFUL.</b> On the <b>night of July 4, 1978</b>, three military men and a 
           friend were hiking on Mount Sona in Sicily, Italy when they saw odd glowing lights. One of the lights 
@@ -565,8 +565,8 @@ from 1930's worldwide.</h2>
 
           <p>At the end of this episode, you can hear a firsthand interview with Bill Foster where he shares 
           his encounter.</p>
-		  
-		  <p>#ufo #uap</p>
+          
+          <p>#ufo #uap</p>
 
           <p><a href="https://prestondennett.weebly.com/" target="blank" rel="noopener noreferrer" 
           title="Preston Dennett Website">PRESTON DENNETT WEBSITE:</a></p>
@@ -658,163 +658,165 @@ from 1930's worldwide.</h2>
           <p><a href="https://www.youtube.com/watch?v=2tl4mUpgVQU&t=16s" target="_blank" rel="noopener noreferrer">
           EYES ON CINEMA EYEWITNESS INTERVIEWS: • Eyewitness accounts of the 1987 Wytheville..</a></p>
 
-        </article>
-        <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #328 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-        <h2 class="chapter-title">
-          <a href="https://youtu.be/q-vjuaxu4iM" 
-          title="328. A Spectacular and Extraordinary Thing: Six Exceptionally Strange Close Encounters of the Second Kind."
-          aria-label="328. A Spectacular and Extraordinary Thing: Six Exceptionally Strange Close Encounters of the Second Kind"
-          target="_blank" rel="noopener noreferrer">EPISODE #328. A<br>
-          SPECTACULAR AND<br>
-          EXTRAORDINARY THING:<br>
-          SIX EXCEPTIONALLY<br>
-          STRANGE CLOSE<br>
-          ENCOUNTERS OF<br>
-          THE<br>
-          SECOND KIND</a></h2>
-        <article>
-          <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-          <h3>July 3, 2026 (0:50:30)</h3>
+    </article>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #328 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <h2 class="chapter-title">
+      <a href="https://youtu.be/q-vjuaxu4iM" 
+      title="328. A Spectacular and Extraordinary Thing: Six Exceptionally Strange Close Encounters 
+	    of the Second Kind."
+      aria-label="328. A Spectacular and Extraordinary Thing: Six Exceptionally Strange Close 
+        Encounters of the Second Kind"
+      target="_blank" rel="noopener noreferrer">EPISODE #328. A<br>
+      SPECTACULAR AND<br>
+      EXTRAORDINARY THING:<br>
+      SIX EXCEPTIONALLY<br>
+      STRANGE CLOSE<br>
+      ENCOUNTERS OF<br>
+      THE<br>
+      SECOND KIND</a></h2>
+    <article>
+      <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+      <h3>July 3, 2026 (0:50:30)</h3>
 
-          <p class="tallFirstLetter">Sometimes when UFOs appear, strange things happen. The presence 
-          of an extraterrestrial craft can affect people and the environment around them in weird and 
-          unusual ways. We call these close encounters of the second kind. These cases don’t receive 
-          much attention, but they have volumes to tell us about the extraterrestrial presence on our 
-          planet. This video presents six exceptionally strange and unusual extraterrestrial encounters 
-          that just might change the way you think about UFOs.</p>
+    <p class="tallFirstLetter">Sometimes when UFOs appear, strange things happen. The presence 
+    of an extraterrestrial craft can affect people and the environment around them in weird and 
+    unusual ways. We call these close encounters of the second kind. These cases don’t receive 
+    much attention, but they have volumes to tell us about the extraterrestrial presence on our 
+    planet. This video presents six exceptionally strange and unusual extraterrestrial encounters 
+    that just might change the way you think about UFOs.</p>
 
-          <p><b>THE DEAFENING UFO.</b> One <b>afternoon in July 1944</b>, two 11-year-old twin girls 
-          played in a field outside their home in Vandy, Quebec, Canada, when they saw a golden, disc-
-          shaped craft in the sky. It slowly approached until it was 40 feet over their heads. It emitted 
-          a deafening whistling sound and a strange forcefield came out of it, pressing the girls onto the 
-          ground. The girls remained glued to the ground for three minutes when the craft darted away. Running 
-          home, the girls discovered that they were both profoundly deaf. Thankfully, their hearing returned 
-          after a few weeks. Investigators learned that other people in the area saw UFOs around the same time. 
-          Perhaps related to the encounter, the twins’ father began to get very sick.</p>
+    <p><b>THE DEAFENING UFO.</b> One <b>afternoon in July 1944</b>, two 11-year-old twin girls 
+    played in a field outside their home in Vandy, Quebec, Canada, when they saw a golden, disc-
+    shaped craft in the sky. It slowly approached until it was 40 feet over their heads. It emitted 
+    a deafening whistling sound and a strange forcefield came out of it, pressing the girls onto the 
+    ground. The girls remained glued to the ground for three minutes when the craft darted away. Running 
+    home, the girls discovered that they were both profoundly deaf. Thankfully, their hearing returned 
+    after a few weeks. Investigators learned that other people in the area saw UFOs around the same time. 
+    Perhaps related to the encounter, the twins’ father began to get very sick.</p>
 
-          <p><b>THE GREATEST SHOCK OF MY LIFE.</b> On <b>October 2, 1956</b>, security guard Harry Sturdevant 
-          was patrolling a construction company in Trenton, New Jersey, when he saw a brilliant red glowing 
-          object approach. In seconds, it was so close that he could hear a hissing noise and smell a noxious 
-          odor. It quickly darted away. The encounter affected Harry badly. He collapsed in pain, choking and 
-          vomiting from the odor. He soon learned that he had lost his sense of smell and taste, and his hearing 
-          deteriorated. He lost work because of the incident. As it was a work-related injury, Harry applied for 
-          workers' compensation. In support of his case, there were 2 other sightings on the same night in the 
-          same area.</p>
+    <p><b>THE GREATEST SHOCK OF MY LIFE.</b> On <b>October 2, 1956</b>, security guard Harry Sturdevant 
+    was patrolling a construction company in Trenton, New Jersey, when he saw a brilliant red glowing 
+    object approach. In seconds, it was so close that he could hear a hissing noise and smell a noxious 
+    odor. It quickly darted away. The encounter affected Harry badly. He collapsed in pain, choking and 
+    vomiting from the odor. He soon learned that he had lost his sense of smell and taste, and his hearing 
+    deteriorated. He lost work because of the incident. As it was a work-related injury, Harry applied for 
+    workers' compensation. In support of his case, there were 2 other sightings on the same night in the 
+    same area.</p>
 
-          <p><b>I WAS VISITED.</b> On <b>December 20, 1968</b>, a 5-year-old boy was awakened when a blue-white 
-          light filled the bedroom of his home in Juneau, Alaska. He went to the window and was shocked to see a 
-          UFO hovering outside his window. He found himself unable to move for 15 minutes as the UFO hung there. 
-          Finally, the craft left and the boy found himself with a very strange effect; his hearing became abnormally 
-          acute.</p>
+    <p><b>I WAS VISITED.</b> On <b>December 20, 1968</b>, a 5-year-old boy was awakened when a blue-white 
+    light filled the bedroom of his home in Juneau, Alaska. He went to the window and was shocked to see a 
+    UFO hovering outside his window. He found himself unable to move for 15 minutes as the UFO hung there. 
+    Finally, the craft left and the boy found himself with a very strange effect; his hearing became abnormally 
+    acute.</p>
 
-          <p><b>THE UFO IN THE COTTON FIELD.</b> One <b>night in August 1973</b>, seven men worked in a cotton field 
-          in Gerena, Spain when a brilliant light approached. As it got closer, they saw it was a disc-shaped craft. 
-          To their horror, it approached and swooped down mere feet above their heads, causing them to lie flat on the 
-          ground to protect themselves. Then the UFO returned and buzzed the men again. For the next few minutes, the 
-          UFO repeatedly buzzed the dive-bombed the men before finally flying away. A few days later, one of the men 
-          had another encounter.</p>
+    <p><b>THE UFO IN THE COTTON FIELD.</b> One <b>night in August 1973</b>, seven men worked in a cotton field 
+    in Gerena, Spain when a brilliant light approached. As it got closer, they saw it was a disc-shaped craft. 
+    To their horror, it approached and swooped down mere feet above their heads, causing them to lie flat on the 
+    ground to protect themselves. Then the UFO returned and buzzed the men again. For the next few minutes, the 
+    UFO repeatedly buzzed the dive-bombed the men before finally flying away. A few days later, one of the men 
+    had another encounter.</p>
  
-          <p><b>THEY WANT TO TAKE ME WITH THEM.</b> One <b>night in Autumn of 1977</b>, Denise was waiting at a bus-
-          station in Sussex, England when a dark oval-shaped UFO hovered overhead. She mentally called out to the UFO 
-          occupants, to come closer and to her amazement, they did. Denise found herself entranced and felt like the 
-          UFO occupants were watching her. Suddenly the bus arrived. Denise later realized she had 20 minutes of missing 
-          time. She was physically affected by the encounter and later began having dreams where the alleged ETs had a 
-          personal message for her.</p>
+    <p><b>THEY WANT TO TAKE ME WITH THEM.</b> One <b>night in Autumn of 1977</b>, Denise was waiting at a bus-
+    station in Sussex, England when a dark oval-shaped UFO hovered overhead. She mentally called out to the UFO 
+    occupants, to come closer and to her amazement, they did. Denise found herself entranced and felt like the 
+    UFO occupants were watching her. Suddenly the bus arrived. Denise later realized she had 20 minutes of 
+	missing time. She was physically affected by the encounter and later began having dreams where the alleged 
+	ETs had a personal message for her.</p>
 
-          <p><b>A SPECTACULAR AND EXTRAORDINARY THING.</b> On the <b>morning of June 5, 1983</b>, Mario Claretta saw a UFO sitting 
-          in the fields by his farm in Varzi, Italy. He alerted his wife and neighbor, both who saw the craft. To their 
-          shock, a man raced up to the UFO, disappeared briefly, then darted away. Shortly later, the craft took off, 
-          leaving behind weird landing traces in the field. The next day, hundreds of people across Italy reported UFOs.</p>
+    <p><b>A SPECTACULAR AND EXTRAORDINARY THING.</b> On the <b>morning of June 5, 1983</b>, Mario Claretta saw a 
+	UFO sitting in the fields by his farm in Varzi, Italy. He alerted his wife and neighbor, both who saw the 
+	craft. To their shock, a man raced up to the UFO, disappeared briefly, then darted away. Shortly later, the 
+	craft took off, leaving behind weird landing traces in the field. The next day, hundreds of people across 
+	Italy reported UFOs.</p>
 
-          <p>Close encounters of the second kind are an important category because these cases contain 
-          evidence beyond just anecdotal eyewitness testimony. Those who say there is no evidence simply 
-          have not done their homework. Of course there is, and a lot of it. The existence of UFOs has 
-          been proven beyond any reasonable doubt. The day is coming when all humanity will not only 
-          believe in the extraterrestrial presence on our planet, they will <b>KNOW</b> it is true.</p>
+    <p>Close encounters of the second kind are an important category because these cases contain 
+    evidence beyond just anecdotal eyewitness testimony. Those who say there is no evidence simply 
+    have not done their homework. Of course there is, and a lot of it. The existence of UFOs has 
+    been proven beyond any reasonable doubt. The day is coming when all humanity will not only 
+    believe in the extraterrestrial presence on our planet, they will <b>KNOW</b> it is true.</p>
 
-          <p>#ufo #uap</p>
+    <p>#ufo #uap</p>
 
-          <p><a href="https://prestondennett.weebly.com/" target="blank" rel="noopener noreferrer" 
-          title="Preston Dennett Website">PRESTON DENNETT WEBSITE:</a></p>
+    <p><a href="https://prestondennett.weebly.com/" target="blank" rel="noopener noreferrer" 
+    title="Preston Dennett Website">PRESTON DENNETT WEBSITE:</a></p>
 
-        </article>
-        <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #327 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-        <h2 class="chapter-title">
-          <a href="https://youtu.be/qC8GqIVVI40" 
-          title="327. The Greatest Evening in My Life: The Onboard UFO Encounter of Sid Padrick."
-          aria-label="327. The Greatest Evening in My Life: The Onboard UFO Encounter of Sid Padrick"
-          target="_blank" rel="noopener noreferrer">EPISODE #327.<br>
-          THE GREATEST<br>
-          EVENING IN MY LIFE:<br>
-          THE ONBOARD<br>
-          UFO ENCOUNTER OF<br>
-          SID PADRICK</a></h2>
-          <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-          <h3>June 26, 2026 (0:59:22)</h3>
+  </article>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #327 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <h2 class="chapter-title">
+    <a href="https://youtu.be/qC8GqIVVI40" 
+    title="327. The Greatest Evening in My Life: The Onboard UFO Encounter of Sid Padrick."
+    aria-label="327. The Greatest Evening in My Life: The Onboard UFO Encounter of Sid Padrick"
+    target="_blank" rel="noopener noreferrer">EPISODE #327.<br>
+    THE GREATEST<br>
+    EVENING IN MY LIFE:<br>
+    THE ONBOARD<br>
+    UFO ENCOUNTER OF<br>
+    SID PADRICK</a></h2>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <h3>June 26, 2026 (0:59:22)</h3>
 
-<p class="tallFirstLetter">For more than a year, Sid Padrick (a TV and radio repairman) 
-had repeatedly felt compelled to take early morning walks on Manresa Beach near his home 
-in Watsonville, California. On the morning of January 30, 1965, he learned the reason why. 
-It was 2am; he had finished his walk and was in the parking lot at Manresa Beach when he 
-heard a buzzing sound. Looking up, he saw a strange disc-shaped craft descend and move 
-closer. As it moved closer, he saw it was a massive flying saucer, 50 feet wide and 30 feet 
-high. Terrified, he turned and ran.</p>
+    <p class="tallFirstLetter">For more than a year, Sid Padrick (a TV and radio repairman) 
+    had repeatedly felt compelled to take early morning walks on Manresa Beach near his home 
+    in Watsonville, California. On the morning of January 30, 1965, he learned the reason why. 
+    It was 2am; he had finished his walk and was in the parking lot at Manresa Beach when he 
+    heard a buzzing sound. Looking up, he saw a strange disc-shaped craft descend and move 
+    closer. As it moved closer, he saw it was a massive flying saucer, 50 feet wide and 30 feet 
+    high. Terrified, he turned and ran.</p>
 
-          <p>A male voice came from the craft, and said, “Do not be frightened, we are not hostile.” 
-		  Sid was still frightened and kept running, and the voice repeated the phrase and told him, 
-		  “You may come aboard, we assure you of no harm.” Sid became curious and stopped to watch the 
-		  craft descend and hover a few feet above the ground. As he moved closer a door opened, and 
-		  somehow, Sid found the courage to step inside.</p>
-          <p>He entered a small room which suddenly brightened with a blinding light. As it dimmed, he 
-		  realized that it was some kind of decontamination chamber. Another door opened and voice invited 
-		  him to step through. With no idea what kind of creature he would meet, and still trembling with 
-		  fear, Sid stepped through the door. He was greeted by a young-looking, dark-haired man wearing a 
-		  skin-tight blue-white suit who introduced himself as Xeno. The man invited Sid to ask him 
-		  questions.</p>
+    <p>A male voice came from the craft, and said, “Do not be frightened, we are not hostile.” 
+    Sid was still frightened and kept running, and the voice repeated the phrase and told him, 
+    “You may come aboard, we assure you of no harm.” Sid became curious and stopped to watch the 
+    craft descend and hover a few feet above the ground. As he moved closer a door opened, and 
+    somehow, Sid found the courage to step inside.</p>
+    <p>He entered a small room which suddenly brightened with a blinding light. As it dimmed, he 
+    realized that it was some kind of decontamination chamber. Another door opened and voice invited 
+    him to step through. With no idea what kind of creature he would meet, and still trembling with 
+    fear, Sid stepped through the door. He was greeted by a young-looking, dark-haired man wearing a 
+    skin-tight blue-white suit who introduced himself as Xeno. The man invited Sid to ask him 
+    questions.</p>
 
-          <p>What followed was a lengthy question and answer session, with Sid asking the ET a long list 
-		  of questions. Who are you? Where do you come from? Why are you here? Why did you contact me? Are 
-		  there others like you? What do you eat? How do you power your craft? Have you met with world 
-		  governments? And many other questions. The human-looking ET answered all of Sid’s questions, 
-		  though some of the responses puzzled him or went over his head.</p>
+    <p>What followed was a lengthy question and answer session, with Sid asking the ET a long list 
+    of questions. Who are you? Where do you come from? Why are you here? Why did you contact me? Are 
+    there others like you? What do you eat? How do you power your craft? Have you met with world 
+    governments? And many other questions. The human-looking ET answered all of Sid’s questions, 
+    though some of the responses puzzled him or went over his head.</p>
 
-          <p>After the Q&A, Sid was invited to view the craft and meet the other crewpersons, which included 
-		  six other men and one woman. All wore the same clothing and looked human, with minor differences. 
-		  The ETs had fair unblemished skin, dark hair, pointed noses and chins, and slightly longer but well-
-		  manicured fingers. Sid was shown seven rooms on the lower floor and was then transported via a type 
-		  of elevator to the second floor where he saw seven other rooms. Most were filled with advanced-looking 
-		  computer-like equipment and soft chairs. One had a type of bed. Another had cabinets filled with 
-		  supplies. Sid was shown a sort of viewing port which displayed a larger mother ship high in the 
-		  atmosphere. He was also shown an image of the ETs home planet, which had dome-shaped buildings in a 
-		  rural setting.</p>
+    <p>After the Q&A, Sid was invited to view the craft and meet the other crewpersons, which included 
+    six other men and one woman. All wore the same clothing and looked human, with minor differences. 
+    The ETs had fair unblemished skin, dark hair, pointed noses and chins, and slightly longer but well-
+    manicured fingers. Sid was shown seven rooms on the lower floor and was then transported via a type 
+    of elevator to the second floor where he saw seven other rooms. Most were filled with advanced-looking 
+    computer-like equipment and soft chairs. One had a type of bed. Another had cabinets filled with 
+    supplies. Sid was shown a sort of viewing port which displayed a larger mother ship high in the 
+    atmosphere. He was also shown an image of the ETs home planet, which had dome-shaped buildings in a 
+    rural setting.</p>
 
-          <p>At one point, the ET told him that they had moved the ship and landed in another area, not only so 
-		  that they would be unobserved but also so that Sid could go outside and inspect the ship. Not only 
-		  that, but so that Sid could look at the area, go there later and verify that his onboard encounter 
-		  could not be explained as a dream. (After his encounter, Sid did later find this area.)</p>
+    <p>At one point, the ET told him that they had moved the ship and landed in another area, not only so 
+    that they would be unobserved but also so that Sid could go outside and inspect the ship. Not only 
+    that, but so that Sid could look at the area, go there later and verify that his onboard encounter 
+    could not be explained as a dream. (After his encounter, Sid did later find this area.)</p>
 
-          <p>Towards the end of his encounter, Sid was taken to a room that the ETs called “the consultation room.” 
-		  Said Sid, “The color effect in that room was so pretty that I almost fainted when I went in, a mixture of 
-		  many beautiful colors. I can’t describe it.” It had many chairs and what appeared to an altar. The ET 
-		  explained that the believed in “a Supreme Deity,” and offered Sid a moment to pray. At this point, Sid 
-		  became so overwhelmed he broke down and cried.</p>
+    <p>Towards the end of his encounter, Sid was taken to a room that the ETs called “the consultation room.” 
+    Said Sid, “The color effect in that room was so pretty that I almost fainted when I went in, a mixture of 
+    many beautiful colors. I can’t describe it.” It had many chairs and what appeared to an altar. The ET 
+    explained that the believed in “a Supreme Deity,” and offered Sid a moment to pray. At this point, Sid 
+    became so overwhelmed he broke down and cried.</p>
 
-          <p>The ET explained that in their society they live very long lives and have overcome disease, crime, poverty, 
-		  vice, overpopulation and the other problems which plague humanity. Soon it became time for Sid to depart. The 
-		  ETs promised to return and dropped him off at the location where he had been invited onboard.</p>
+    <p>The ET explained that in their society they live very long lives and have overcome disease, crime, poverty, 
+    vice, overpopulation and the other problems which plague humanity. Soon it became time for Sid to depart. The 
+    ETs promised to return and dropped him off at the location where he had been invited onboard.</p>
 
-          <p>Following the encounter, Sid told only his family and one friend. But he was urged to report it to the Air 
-		  Force, which he did. The Air Force showed great interest in his case and conducted a full investigation but 
-		  asked him not to reveal most of the details of his encounter. Sid, however, felt it was important that people 
-		  know the truth and soon gave many interviews and lectures about his encounter. The response was overwhelmingly 
-		  positive. But after a year or two, Sid stopped speaking publicly. Reportedly, he did have further encounters, 
-		  but if so, he never talked about them publicly.</p>
+    <p>Following the encounter, Sid told only his family and one friend. But he was urged to report it to the Air 
+    Force, which he did. The Air Force showed great interest in his case and conducted a full investigation but 
+    asked him not to reveal most of the details of his encounter. Sid, however, felt it was important that people 
+    know the truth and soon gave many interviews and lectures about his encounter. The response was overwhelmingly      positive. But after a year or two, Sid stopped speaking publicly. Reportedly, he did have further encounters, 
+    but if so, he never talked about them publicly.</p>
  
-          <p>Sid says that he was forever changed by his encounter. His health improved dramatically. He began having 
-		  out-of-body experiences. He lost all fear of death. His mind filled with new technological ideas. He was 
-		  awakened spiritually and more. He called the encounter, “the best evening of my life,” and says that the 
-		  ETs were entirely benevolent and that we have nothing to fear from them.</p>
-          <p>#ufo #uap</p>
+    <p>Sid says that he was forever changed by his encounter. His health improved dramatically. He began having 
+    out-of-body experiences. He lost all fear of death. His mind filled with new technological ideas. He was 
+    awakened spiritually and more. He called the encounter, “the best evening of my life,” and says that the 
+    ETs were entirely benevolent and that we have nothing to fear from them.</p>
+    <p>#ufo #uap</p>
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #326 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 class="chapter-title">
