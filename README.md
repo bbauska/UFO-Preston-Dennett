@@ -152,34 +152,34 @@ from 1930's worldwide.</h2>
     fainted. She woke up back in bed. She wondered if it was a dream until years later when she saw images 
     of grays and learned that her friend’s brother had also seen gray aliens.</p>
 
-          <p><b>THEY LOOKED VERY BEAUTIFUL.</b> On the <b>night of July 4, 1978</b>, three military men and a 
-          friend were hiking on Mount Sona in Sicily, Italy when they saw odd glowing lights. One of the lights 
-          seemed to land. Going to investigate, they came upon a landed saucer and a group of humanoids, some 
-          tall, beautiful and fair, and other short beings in dark jumpsuits. Two of the tall figures approached 
-          the group who were paralyzed in fear. When the figures left, the four witnesses fled in a panic.</p>
+    <p><b>THEY LOOKED VERY BEAUTIFUL.</b> On the <b>night of July 4, 1978</b>, three military men and a 
+    friend were hiking on Mount Sona in Sicily, Italy when they saw odd glowing lights. One of the lights 
+    seemed to land. Going to investigate, they came upon a landed saucer and a group of humanoids, some 
+    tall, beautiful and fair, and other short beings in dark jumpsuits. Two of the tall figures approached 
+    the group who were paralyzed in fear. When the figures left, the four witnesses fled in a panic.</p>
 
-          <p><b>TWO LITTLE MEN IN SILVER CLOTHES.</b> On the <b>night of December 13, 1979</b>, Wang Jian-min 
-          drove along a remote mountain road near Lanxi, in Zhejiang Province, China and came upon a car stopped 
-          on the highway. The man in the car said he had just seen a brilliant light two strange humanoids in 
-          front of his car. Wang was skeptical, but driving ahead, he soon saw them too!</p>
+    <p><b>TWO LITTLE MEN IN SILVER CLOTHES.</b> On the <b>night of December 13, 1979</b>, Wang Jian-min 
+    drove along a remote mountain road near Lanxi, in Zhejiang Province, China and came upon a car stopped 
+    on the highway. The man in the car said he had just seen a brilliant light two strange humanoids in 
+    front of his car. Wang was skeptical, but driving ahead, he soon saw them too!</p>
 
-          <p><b>I THINK WE WERE ABDUCTED.</b> Early on the <b>morning of September 17, 2007</b>, two sixth-grade 
-          students were getting ready to walk to school in Newport, Kentucky when they saw a massive dark craft 
-          hovering nearby. Through windows, they saw gray-type humanoids looking down at them. They ran away 
-          but soon realized they were missing time. They both believe they were taken onboard.</p>
+    <p><b>I THINK WE WERE ABDUCTED.</b> Early on the <b>morning of September 17, 2007</b>, two sixth-grade 
+    students were getting ready to walk to school in Newport, Kentucky when they saw a massive dark craft 
+    hovering nearby. Through windows, they saw gray-type humanoids looking down at them. They ran away 
+    but soon realized they were missing time. They both believe they were taken onboard.</p>
 
-          <p>These ten cases show the incredible variety of humanoids, how scary it can be to encounter 
-          them, and the profound impact they have on the witnesses.</p>
+    <p>These ten cases show the incredible variety of humanoids, how scary it can be to encounter 
+    them, and the profound impact they have on the witnesses.</p>
           
-          <p>#uap #ufo</p>
+    <p>#uap #ufo</p>
 
-          <p><a href="https://prestondennett.weebly.com/" target="blank" rel="noopener noreferrer" 
-          title="Preston Dennett Website">PRESTON DENNETT WEBSITE:</a></p>
+    <p><a href="https://prestondennett.weebly.com/" target="blank" rel="noopener noreferrer" 
+      title="Preston Dennett Website">PRESTON DENNETT WEBSITE:</a></p>
 
-        </article>
-        <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #334 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-        <h2 class="chapter-title">
-          <a href="https://youtu.be/xhOQP45z5CA" 
+    </article>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #334 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <h2 class="chapter-title">
+      <a href="https://youtu.be/xhOQP45z5CA" 
           title="334. Just When You Think You've Heard Everything."
           aria-label="334. Just When You Think You've Heard Everything"
           target="_blank" rel="noopener noreferrer">EPISODE #334.<br>
@@ -188,100 +188,100 @@ from 1930's worldwide.</h2>
           YOU'VE<br>
           HEARD<br>
           EVERYTHING</a></h2>
-        <article>
-          <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-          <h3>August 14, 2026 (1:04:56)</h3>
+    <article>
+      <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+      <h3>August 14, 2026 (1:04:56)</h3>
 
-          <p class="tallFirstLetter">High strangeness is a consistent feature of many UFO encounters, 
-          and yet, some encounters are weirder than others. This video presents eight cases of extreme 
-          high strangeness, encounters with bizarre and unique elements that show we still have much to 
-          learn about UFOs and the extraterrestrial presence on our planet.</p>
+      <p class="tallFirstLetter">High strangeness is a consistent feature of many UFO encounters, 
+      and yet, some encounters are weirder than others. This video presents eight cases of extreme 
+      high strangeness, encounters with bizarre and unique elements that show we still have much to 
+      learn about UFOs and the extraterrestrial presence on our planet.</p>
 
-          <p><b>UFO GRANTS SLAVES THEIR FREEDOM?</b> According to Missouri historian, Earl Augustus Collins, 
-          in the <b>mid-1800s</b>, a man named Mr. Davidson owned a farm in Columbus Township in Missouri, 
-          using slaves to run his farm. One night a “mystery star” showed up in the sky, causing much 
-          discussion. Each night the object returned, growing closer and larger, until one night it was so 
-          close, everyone on the farm became afraid. Soon events came to a startling conclusion.</p>
+    <p><b>UFO GRANTS SLAVES THEIR FREEDOM?</b> According to Missouri historian, Earl Augustus Collins, 
+    in the <b>mid-1800s</b>, a man named Mr. Davidson owned a farm in Columbus Township in Missouri, 
+    using slaves to run his farm. One night a “mystery star” showed up in the sky, causing much 
+    discussion. Each night the object returned, growing closer and larger, until one night it was so 
+    close, everyone on the farm became afraid. Soon events came to a startling conclusion.</p>
 
-          <p><b>I FELT I HAD TURNED TO STONE.</b> On <b>October 17, 1944</b>, Italian soldier Gioacchino Robatto 
-          was Piazzale Loreto located in the heart of Milan, Italy and saw hundreds of people in a state of panic 
-          staring at the sky. Looking up he saw a huge saucer-shaped craft hovering in perfect silence overhead. 
-          He wondered if it might be a new secret weapon from the Germans. Sirens blared as people stared in shock. 
-          Suddenly the craft darted away at high speed. The encounter inspired Gioacchino to become a UFO researcher.</p>
+    <p><b>I FELT I HAD TURNED TO STONE.</b> On <b>October 17, 1944</b>, Italian soldier Gioacchino Robatto 
+    was Piazzale Loreto located in the heart of Milan, Italy and saw hundreds of people in a state of panic 
+    staring at the sky. Looking up he saw a huge saucer-shaped craft hovering in perfect silence overhead. 
+    He wondered if it might be a new secret weapon from the Germans. Sirens blared as people stared in shock. 
+    Suddenly the craft darted away at high speed. The encounter inspired Gioacchino to become a UFO researcher.</p>
 
-          <p><b>I WAS CHOSEN.</b> One <b>night in August 1948</b>, sisters Doris Gregg and Connie Sypert were 
-          outside with their family when a fleet of UFOs appeared overhead Hundreds of people in the area viewed 
-          the spectacle. Suddenly a UFO dropped down and struck them with a beam of light. This began a series of 
-          sightings which convinced the sisters that they had some sort of relationship with the UFO occupants. 
-          Before long Doris encountered a very strange humanoid creature.</p>
+    <p><b>I WAS CHOSEN.</b> One <b>night in August 1948</b>, sisters Doris Gregg and Connie Sypert were 
+    outside with their family when a fleet of UFOs appeared overhead Hundreds of people in the area viewed 
+    the spectacle. Suddenly a UFO dropped down and struck them with a beam of light. This began a series of 
+    sightings which convinced the sisters that they had some sort of relationship with the UFO occupants. 
+    Before long Doris encountered a very strange humanoid creature.</p>
 
-          <p><b>THE PEACH TREE AND THE UFO.</b> On <b>July 22, 1955</b>, Ed Mootz tended to the peach tree outside 
-          his home in Cincinnati, Ohio. Suddenly, burning hot red drops of liquid rained down on him from above. 
-          Looking up, he saw what newspapers called a weird red “cloud.” Ed Mootz, however, said that it was actually 
-          a structured craft shaped much like a pear. To his dismay, his peach tree and the surrounding vegetation 
-          rapidly withered and died. Soon the Air Force showed up to take away the peach tree.</p>
+    <p><b>THE PEACH TREE AND THE UFO.</b> On <b>July 22, 1955</b>, Ed Mootz tended to the peach tree outside 
+    his home in Cincinnati, Ohio. Suddenly, burning hot red drops of liquid rained down on him from above. 
+    Looking up, he saw what newspapers called a weird red “cloud.” Ed Mootz, however, said that it was actually 
+    a structured craft shaped much like a pear. To his dismay, his peach tree and the surrounding vegetation 
+    rapidly withered and died. Soon the Air Force showed up to take away the peach tree.</p>
 
-          <p><b>A MINIATURE UFO.</b> On the <b>morning of May 18,1968</b>, Nightwatchman Caetano Sergio returned 
-          to his home in Caconde, Brazil and found a 7-inch-long heavy metallic cylinder with weird markings in 
-          his yard. It had no seams or rivets, just two odd dials on either end. He placed it on a shelf in his 
-          bathroom. The next night, he came home to check on his pregnant wife and found his family standing outside 
-          crying. He learned that the little object had started emitting a buzzing sound, a blinding blue light and 
-          a burning heat. Suddenly the object rose up, punched a hole in his roof and took off.</p>
+    <p><b>A MINIATURE UFO.</b> On the <b>morning of May 18,1968</b>, Nightwatchman Caetano Sergio returned 
+    to his home in Caconde, Brazil and found a 7-inch-long heavy metallic cylinder with weird markings in 
+    his yard. It had no seams or rivets, just two odd dials on either end. He placed it on a shelf in his 
+    bathroom. The next night, he came home to check on his pregnant wife and found his family standing outside 
+    crying. He learned that the little object had started emitting a buzzing sound, a blinding blue light and 
+    a burning heat. Suddenly the object rose up, punched a hole in his roof and took off.</p>
 
-          <p><b>UFO TRUCKSTOP.</b> On the <b>morning of March 4, 1969</b>, mail carrier William Overstreet was driving 
-          near Plainview, Missouri when a massive red sphere appeared, moved over the road and floated along in the 
-          same direction that William was driving. Suddenly it stopped and sent down a brilliant beam of white light 
-          into the middle of the road. As William approached it, his radio died, followed by his truck engine. He felt 
-          an intense burning heat coming from the object. It then proceeded down the road, still keeping the beam fixed 
-          on the road, before finally retracting the beam and darting off to the southeast.</p>
+    <p><b>UFO TRUCKSTOP.</b> On the <b>morning of March 4, 1969</b>, mail carrier William Overstreet was driving 
+    near Plainview, Missouri when a massive red sphere appeared, moved over the road and floated along in the 
+	same direction that William was driving. Suddenly it stopped and sent down a brilliant beam of white light 
+	into the middle of the road. As William approached it, his radio died, followed by his truck engine. He felt 
+	an intense burning heat coming from the object. It then proceeded down the road, still keeping the beam fixed 
+	on the road, before finally retracting the beam and darting off to the southeast.</p>
 
-          <p><b>UFO LEVITATES FAMILY IN THEIR CAR.</b> Around <b>dusk on November 30, 1969</b>, the Ator family drove 
-          along a highway outside Plainville, Illinois when a glowing red craft suddenly appeared from the right, 
-          swooped down over their car and lifted it off the highway. The family was in a state of shock as their car 
-          was carried a short distance about one foot above the road and then set gently down. The craft darted off 
-          at high speed, never to be seen again.</p>
+    <p><b>UFO LEVITATES FAMILY IN THEIR CAR.</b> Around <b>dusk on November 30, 1969</b>, the Ator family drove 
+    along a highway outside Plainville, Illinois when a glowing red craft suddenly appeared from the right, 
+    swooped down over their car and lifted it off the highway. The family was in a state of shock as their car 
+    was carried a short distance about one foot above the road and then set gently down. The craft darted off 
+    at high speed, never to be seen again.</p>
 
-          <p><b>THE ENERGY BLOBS.</b> On the <b>night of December 22, 1993</b>, a man was getting ready for bed when 
-          his house filled with a strange white light. It threw him to the ground and he was unable to move. He heard 
-          his wife screaming in the bedroom. Suddenly he found himself in a strange cavern where weird energy blobs 
-          began to speak to him. Very quickly he was back in his living room, which still blazed with light. With 
-          great effort, he stood up and struggled into the room. The light receded and his pregnant wife said that 
-          some “thing” was poking her in the head. This was one of many unexplained incidents including visitations 
-          from childhood, weird marks on his body, and jewelry missing from the house.</p>
+    <p><b>THE ENERGY BLOBS.</b> On the <b>night of December 22, 1993</b>, a man was getting ready for bed when 
+    his house filled with a strange white light. It threw him to the ground and he was unable to move. He heard 
+    his wife screaming in the bedroom. Suddenly he found himself in a strange cavern where weird energy blobs 
+    began to speak to him. Very quickly he was back in his living room, which still blazed with light. With 
+    great effort, he stood up and struggled into the room. The light receded and his pregnant wife said that 
+    some “thing” was poking her in the head. This was one of many unexplained incidents including visitations 
+    from childhood, weird marks on his body, and jewelry missing from the house.</p>
 
-          <p>Eight cases of high strangeness, each a reminder that there is still much we don’t know about the 
-          extraterrestrial presence on our planet.</p>
+    <p>Eight cases of high strangeness, each a reminder that there is still much we don’t know about the 
+    extraterrestrial presence on our planet.</p>
           
-          <p>#ufo #uap</p>
+    <p>#ufo #uap</p>
           
-          <p><a href="https://prestondennett.weebly.com/" target="blank" rel="noopener noreferrer" 
-          title="Preston Dennett Website">PRESTON DENNETT WEBSITE:</a></p>
+    <p><a href="https://prestondennett.weebly.com/" target="blank" rel="noopener noreferrer" 
+      title="Preston Dennett Website">PRESTON DENNETT WEBSITE:</a></p>
 
-        </article>
-        <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #333 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-        <h2 class="chapter-title">
-          <a href="https://youtu.be/x5OJsCAvw8Y" 
-          title="333. In Total Shock: Eight Amazing Onboard UFO Encounters."
-          aria-label="333. In Total Shock: Eight Amazing Onboard UFO Encounters"
-          target="_blank" rel="noopener noreferrer">EPISODE #333.<br>
-          IN TOTAL<br>
-          SHOCK:<br>
-          EIGHT AMAZING<br>
-          ONBOARD UFO<br>
-          ENCOUNTERS</a></h2>
-        <article>
-          <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-          <h3>August 7, 2026 (0:59:27)</h3>
+  </article>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ episode #333 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <h2 class="chapter-title">
+    <a href="https://youtu.be/x5OJsCAvw8Y" 
+    title="333. In Total Shock: Eight Amazing Onboard UFO Encounters."
+    aria-label="333. In Total Shock: Eight Amazing Onboard UFO Encounters"
+    target="_blank" rel="noopener noreferrer">EPISODE #333.<br>
+    IN TOTAL<br>
+    SHOCK:<br>
+    EIGHT AMAZING<br>
+    ONBOARD UFO<br>
+    ENCOUNTERS</a></h2>
+  <article>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <h3>August 7, 2026 (0:59:27)</h3>
 
-          <p class="tallFirstLetter">Onboard UFO encounters are perhaps the most fascinating of all 
-          encounters, and they are certainly the most extensive. It is almost impossible to explain 
-          away an experience when you suddenly find yourself being taken inside a craft. And it 
-          happens more often than most people know. This video presents eight amazing onboard UFO 
-          encounters. In each case, the witnesses’ lives were changed forever as they struggle to 
-          understand what happened to them. And why!</p>
+    <p class="tallFirstLetter">Onboard UFO encounters are perhaps the most fascinating of all 
+    encounters, and they are certainly the most extensive. It is almost impossible to explain 
+    away an experience when you suddenly find yourself being taken inside a craft. And it 
+    happens more often than most people know. This video presents eight amazing onboard UFO 
+    encounters. In each case, the witnesses’ lives were changed forever as they struggle to 
+    understand what happened to them. And why!</p>
 
-          <p><b>SCARED TO DEATH.</b> In <b>June of 1970</b>,  a boy was just eleven years old, living with his family in rural Geneseo, Illinois. One night he woke up to find himself onboard a UFO. He was inside a small metallic rounded room with indirect lighting. He sat on a bench next to another man who seemed to be catatonic. He tried vainly to get the man’s attention. Looking through a porthole, he saw a corridor inside the craft. Suddenly a hairy humanoid walked by. The boy was scared to death and began to beat his fists on the window. The next thing he knew, he was back in bed, and it was morning.</p>
-
+    <p><b>SCARED TO DEATH.</b> In <b>June of 1970</b>,  a boy was just eleven years old, living with his family in Geneseo, Illinois. One night he woke up to find himself onboard a UFO. He was inside a small metallic rounded ith indirect lighting. He sat on a bench next to another man who seemed to be catatonic. He tried vainly to get ths attention. Looking through a porthole, he saw a corridor inside the craft. Suddenly a hairy humanoid walked byboy was scared to death and began to beat his fists on the window. The next thing he knew, he was back in bed, and it was morning.</p>
+	
           <p><b>THEY ARE NOT HUMANS.</b> On the <b>night of March 23, 1974</b>, Gosta Hager was walking home when a glowing object appeared and zoomed towards him. Fearing it would strike him, Gosta leaped off the road. His next memory was of standing on his front doorstep with a wound on his head. Later, under hypnosis, he recalled that he was pulled onboard the craft and met strange beings who didn’t look human. He fought with them as they tried to place a device on his head. They told him that he had a special mission. Unfortunately, he doesn’t recall what it was. At the time of his encounter, many people in the area were seeing UFOs.</p>
 
           <p><b>NO HARM WILL COME TO YOU.</b> In the <b>middle of the night on August 30, 1978</b>, a young man named Sharkov woke up to go the outhouse near the beach of the Black Sea near the Kara-Daga Mountains by Planerskoye, Ukraine. To his amazement, he saw a strange craft hovering over the water. He swam beneath the craft and was suddenly pulled up inside it. Unseen ETs spoke to him and showed him a 3-dimensional star chart of their home star system. Just when Sharkov thought he might be taken away forever, he was let go.</p> 
